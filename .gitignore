@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+journal.db
+journal.db-*
+reports/
+HALT
+keys/
+.worktrees/
+.superpowers/
+.backtest_cache/
